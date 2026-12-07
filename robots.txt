@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /api/
 
-Sitemap: https://off-the-clock-cursor.vercel.app/sitemap.xml
+Sitemap: https://www.offtheclock.co.za/sitemap.xml

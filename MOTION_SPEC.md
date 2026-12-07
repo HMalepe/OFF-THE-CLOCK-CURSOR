@@ -250,7 +250,7 @@ Lives on `faq.html`. The page opens with `.page-lead` (a short ink block under t
 
 ### Site plumbing (handover audit)
 - Episodes: `/api/episodes` (Vercel function) reads the channel feed (UCGMNq--H05H_Lfa4K4J1b9Q), keeps titles with "Ep. NN", returns the newest 3; edge-cached 3h (`s-maxage=10800`). The page updates the three `[data-ep]` cards in place and every `[data-latest-ep]` link; the built-in cards are the fallback.
-- Share: absolute `og:image` (`assets/share.jpg`, 1200×630), `og:url`, canonical, `twitter:image`. Domain is `off-the-clock-cursor.vercel.app` until a custom domain is set (update canonical, og:url, og:image, robots.txt, sitemap.xml together).
+- Share: absolute `og:image` (`assets/share.jpg`, 1200×630), `og:url`, canonical, `twitter:image`. Domain is `www.offtheclock.co.za` (was `off-the-clock-cursor.vercel.app` until a custom domain is set (update canonical, og:url, og:image, robots.txt, sitemap.xml together).
 - `robots.txt`, `sitemap.xml`, branded `404.html`, `vercel.json` (security headers; assets cached 1 day + SWR).
 - Subscribe (header + newsletter section) goes to YouTube `?sub_confirmation=1`; the dead email form is gone.
 - Phones: the hero title stays visible while the trailer plays (it sits below the band); band, controls and title are centred as one group (`--band-top`).
